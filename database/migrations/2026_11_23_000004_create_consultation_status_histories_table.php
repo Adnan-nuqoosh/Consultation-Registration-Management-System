@@ -15,7 +15,7 @@ return new class extends Migration {
             $table->string('to_status', 40);
             $table->text('note')->nullable();
             $table->timestamp('changed_at')->useCurrent();
-            $table->index(['consultation_request_id', 'changed_at']);
+            $table->index(['consultation_request_id', 'changed_at'], 'csh_request_changed_idx');
         });
     }
 
