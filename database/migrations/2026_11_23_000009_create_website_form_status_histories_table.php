@@ -15,7 +15,7 @@ return new class extends Migration {
             $table->string('to_status', 40);
             $table->text('note')->nullable();
             $table->timestamp('changed_at')->useCurrent();
-            $table->index(['website_form_submission_id', 'changed_at']);
+            $table->index(['website_form_submission_id', 'changed_at'], 'wfs_request_changed_idx');
         });
     }
 
