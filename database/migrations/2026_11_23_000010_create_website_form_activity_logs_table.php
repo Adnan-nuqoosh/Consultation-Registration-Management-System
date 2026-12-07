@@ -14,7 +14,7 @@ return new class extends Migration {
             $table->string('action', 64);
             $table->json('details')->nullable();
             $table->timestamp('created_at')->useCurrent();
-            $table->index(['website_form_submission_id', 'created_at']);
+            $table->index(['website_form_submission_id', 'created_at'], 'wfa_request_created_idx');
         });
     }
 
